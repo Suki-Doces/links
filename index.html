@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suki Doces · Links</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* VOICE: carinhoso, artesanal, direto — uma vitrine de doceria.
+   IDEA: uma caixa de bombons; cada compartimento guarda um link do projeto.
+   PICTURE: cada compartimento tem sua ilustração: celulares, notebook, editor de código, canvas de design.
+   COLOUR and TYPE: creme + rosa Suki + cacau; Instrument Serif para títulos, Jost para texto.
+   LAYOUT: cabeçalho com a logo, caixa 2×2 de links, faixa da equipe, rodapé. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#FCF8F3,#1A1210);--ink:light-dark(#201613,#FCF1EC);--soft:light-dark(#5A443D,#D9C6BF);
+  --pink:#E92290;--pinkInk:light-dark(#C2166F,#FF7DBE);--rose:#F7B5CC;--blush:light-dark(#FFF0F7,#2A1B1F);
+  --card:light-dark(#FFFDFB,#241815);--line:light-dark(#F0DCE3,#3A2722);--cacau:#201613;--box:light-dark(#533931,#0F0A09)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+.serif{font-family:'Instrument Serif',Georgia,serif;font-weight:400}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(4vw,16px)}
+
+/* Cabeçalho */
+header.wrap{padding:64px max(4vw,16px) 44px;text-align:center;position:relative}
+header::before{content:"";position:absolute;inset:0 0 auto 0;height:260px;background:radial-gradient(60% 100% at 50% 0%,color-mix(in srgb,var(--pink) 22%,transparent),transparent 70%);pointer-events:none}
+.logo{width:132px;height:132px;border-radius:50%;display:block;margin:0 auto 20px;box-shadow:0 18px 40px -12px rgba(233,34,144,.55);position:relative}
+h1{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(44px,7vw,64px);line-height:1.02;margin:0;text-wrap:balance}
+.intro{max-width:560px;margin:14px auto 0;color:var(--soft);font-size:17px;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+.meta span{font-size:14px;font-weight:500;padding:6px 14px;border-radius:99px;background:var(--blush);color:var(--pinkInk)}
+
+/* A caixa de bombons */
+.box{background:var(--box);border-radius:36px;padding:14px;box-shadow:0 30px 60px -30px rgba(32,22,19,.6)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;background:var(--card);border-radius:26px;overflow:hidden;text-decoration:none;transition:transform .25s ease,box-shadow .25s ease;outline-offset:4px}
+a.tile:hover{transform:translateY(-4px);box-shadow:0 20px 40px -20px rgba(233,34,144,.6)}
+.tile:focus-visible{outline:3px solid var(--pink)}
+.art{height:250px;position:relative;overflow:hidden;display:grid;place-items:center}
+.info{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px 20px;border-top:1px solid var(--line)}
+.info h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:32px;line-height:1.05;margin:0}
+.info p{margin:2px 0 0;color:var(--soft);font-size:15px}
+.go{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--pink);color:#fff;font-size:20px;transition:transform .25s}
+.tile:hover .go{transform:rotate(-45deg)}
+
+/* Arte 1: celulares */
+.a-app{background:linear-gradient(160deg,#FFE3F0,#F7B5CC)}
+.phone{width:138px;aspect-ratio:9/19;border-radius:24px;border:6px solid var(--cacau);background:#FCF8F3;overflow:hidden;position:absolute;box-shadow:0 18px 30px -12px rgba(32,22,19,.5);display:flex;flex-direction:column}
+.p1{left:calc(50% - 128px);top:30px;transform:rotate(-6deg)}
+.p2{left:calc(50% - 4px);top:52px;transform:rotate(5deg)}
+.ph-top{background:#E92290;color:#FCF8F3;font:400 17px/1 'Instrument Serif',serif;padding:16px 10px 8px}
+.ph-hero{background:#FFF0F7;padding:10px;font:400 14px/1.05 'Instrument Serif',serif;color:#201613}
+.ph-hero i{color:#E92290}
+.ph-row{display:flex;gap:6px;align-items:center;margin:7px 8px 0;background:#fff;border-radius:8px;padding:5px}
+.sq{width:22px;height:22px;border-radius:6px;flex:none}
+.ln{height:5px;border-radius:3px;background:#EADCD6;margin:3px 0}
+.ph-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:8px}
+.ph-grid div{aspect-ratio:1;border-radius:8px}
+.ph-nav{margin-top:auto;display:flex;justify-content:space-around;padding:7px 0;border-top:1px solid #F0DCE3}
+.ph-nav i{width:6px;height:6px;border-radius:50%;background:#D9C6BF}.ph-nav i:first-child{background:#E92290}
+
+/* Arte 2: notebook */
+.a-web{background:linear-gradient(160deg,#3A2722,#201613)}
+.laptop{width:78%;max-width:380px;position:relative;top:10px}
+.screen{border:8px solid #0F0A09;border-bottom-width:12px;border-radius:14px 14px 0 0;background:#FCF8F3;overflow:hidden;aspect-ratio:16/10;display:flex;flex-direction:column}
+.bar{display:flex;gap:4px;align-items:center;background:#EFE6E1;padding:5px 7px}
+.bar i{width:6px;height:6px;border-radius:50%;background:#D9C6BF}
+.bar span{margin-left:6px;font:500 9px Jost;color:#7A6560;background:#fff;border-radius:6px;padding:1px 8px}
+.w-nav{display:flex;justify-content:space-between;align-items:center;background:#E92290;color:#FCF8F3;padding:5px 9px;font:400 13px 'Instrument Serif',serif}
+.w-nav b{font:600 7px Jost;background:#FCF8F3;color:#E92290;border-radius:6px;padding:2px 6px}
+.w-hero{flex:1;background:linear-gradient(120deg,#533931,#9A5B6B);color:#FCF8F3;padding:10px 12px;font:400 17px/1.02 'Instrument Serif',serif}
+.w-hero small{display:block;font:600 7px Jost;letter-spacing:.04em;opacity:.8;margin-bottom:4px}
+.w-cards{display:flex;gap:6px;padding:7px 9px}
+.w-cards div{flex:1;height:26px;border-radius:5px}
+.base{height:12px;margin:0 -9%;background:linear-gradient(#5C4A44,#2E201C);border-radius:0 0 14px 14px}
+
+/* Arte 3: código */
+.a-code{background:#140D0B}
+.editor{position:absolute;inset:26px 26px 0 26px;background:#201613;border-radius:14px 14px 0 0;border:1px solid #3A2722;padding:30px 18px 0;font:13px/1.75 'JetBrains Mono',monospace;color:#E8D9D2;white-space:pre;overflow:hidden}
+.editor::before{content:"";position:absolute;left:14px;top:11px;width:8px;height:8px;border-radius:50%;background:#E92290;box-shadow:14px 0 #F7B5CC,28px 0 #533931}
+.editor .k{color:#FF7DBE}.editor .s{color:#F7B5CC}.editor .c{color:#8A7570}.editor .f{color:#FFD7A8}
+.graph{position:absolute;right:18px;bottom:16px;width:96px;height:120px}
+
+/* Arte 4: canvas de design */
+.a-fig{background-color:#F1ECEA;background-image:radial-gradient(#D6CBC7 1.2px,transparent 1.2px);background-size:16px 16px}
+:root[data-theme=dark] .a-fig{background-color:#2A201D;background-image:radial-gradient(#4A3A35 1.2px,transparent 1.2px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .a-fig{background-color:#2A201D;background-image:radial-gradient(#4A3A35 1.2px,transparent 1.2px)}}
+.fr{position:absolute;width:74px;aspect-ratio:9/19;background:#FCF8F3;border-radius:8px;box-shadow:0 8px 18px -8px rgba(32,22,19,.35);overflow:hidden}
+.fr::before{content:"";display:block;height:22%;background:#E92290}
+.fr .ln{margin:6px 7px}
+.f1{left:calc(50% - 150px);top:44px}.f2{left:calc(50% - 37px);top:30px}.f3{left:calc(50% + 76px);top:44px}
+.fr-label{position:absolute;font:500 10px Jost;color:#7A6560}
+.sel{position:absolute;left:calc(50% - 41px);top:26px;width:82px;height:164px;border:2px solid #E92290}
+.sel i{position:absolute;width:8px;height:8px;background:#fff;border:2px solid #E92290}
+.sel i:nth-child(1){left:-5px;top:-5px}.sel i:nth-child(2){right:-5px;top:-5px}.sel i:nth-child(3){left:-5px;bottom:-5px}.sel i:nth-child(4){right:-5px;bottom:-5px}
+.dim{position:absolute;left:50%;transform:translateX(-50%);top:198px;font:600 10px Jost;color:#fff;background:#E92290;border-radius:4px;padding:1px 6px}
+.cursor{position:absolute;left:calc(50% + 52px);top:150px}
+.cursor b{display:inline-block;margin:14px 0 0 12px;font:600 11px Jost;color:#fff;background:#201613;border-radius:99px;padding:3px 10px}
+.swatches{position:absolute;left:18px;bottom:16px;display:flex;gap:5px;background:#fff;padding:6px;border-radius:10px;box-shadow:0 6px 14px -8px rgba(0,0,0,.3)}
+.swatches i{width:16px;height:16px;border-radius:50%}
+.tools{position:absolute;right:18px;bottom:16px;display:flex;gap:4px;background:#201613;padding:6px;border-radius:10px}
+.tools i{width:18px;height:18px;border-radius:5px;background:#3A2722}.tools i:first-child{background:#E92290}
+
+/* Identidade */
+.brand{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin:28px 0 0;padding:18px 22px;border-radius:22px;background:var(--blush)}
+.brand p{margin:0;font-size:15px;color:var(--soft)}
+.dots{display:flex;gap:8px}.dots i{width:28px;height:28px;border-radius:50%;border:2px solid var(--card)}
+
+/* Equipe */
+.team{padding:64px 0 24px}
+.team h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(34px,5vw,44px);line-height:1.05;margin:0 0 6px;text-align:center}
+.team .sub{text-align:center;color:var(--soft);margin:0 0 28px}
+.people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.av{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:600 17px Jost;color:#fff;margin-bottom:8px}
+.person h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:28px;line-height:1.05;margin:0}
+.role{font-weight:600;color:var(--pinkInk);font-size:15px;margin:0}
+.stack{color:var(--soft);font-size:15px;margin:0 0 14px}
+.li{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;border-radius:14px;background:var(--cacau);color:#FCF8F3;text-decoration:none;font-weight:600;transition:background .2s}
+:root[data-theme=dark] .li{background:#3A2722}
+.li:hover{background:var(--pink)}
+.li:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+
+footer.wrap{text-align:center;padding:36px max(4vw,16px) 56px;color:var(--soft);font-size:14px}
+footer .serif{font-size:22px;color:var(--ink);display:block;margin-bottom:4px}
+
+
+.phone img,.screen>img,.bg-frame img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.phone{width:150px}
+.p1{left:calc(50% - 150px);top:26px}.p2{left:calc(50% + 2px);top:44px}
+.screen>img{flex:1;min-height:0}
+.qr{position:absolute;right:14px;bottom:14px;display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:7px 10px 7px 7px;box-shadow:0 10px 24px -12px rgba(32,22,19,.5);font:600 11px/1.25 Jost;color:#201613}
+.qr img{width:64px;height:64px;display:block}
+@media (hover:none),(max-width:900px){.qr{display:none}}
+.bg-frame{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:62%;max-width:300px;height:160px;border-radius:6px;overflow:hidden;box-shadow:0 14px 30px -14px rgba(32,22,19,.45);background:#fff}
+.a-fig .fr-label{left:calc(50% - min(31%,150px));top:22px}
+.a-fig .sel{left:calc(50% - min(31%,150px) - 3px);top:37px;width:calc(min(62%,300px) + 6px);height:166px}
+.a-fig .dim{top:244px;display:none}
+.a-fig .cursor{left:calc(50% + min(24%,110px));top:120px}
+.tile.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:28px;padding:24px 28px;background:var(--blush)}
+.brand-logo{width:150px;height:150px;flex:none;border-radius:50%;filter:drop-shadow(0 14px 22px rgba(233,34,144,.35))}
+.brand-txt h2{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:32px;line-height:1.05;margin:0 0 6px}
+.brand-txt p{margin:0;color:var(--soft);font-size:15px;max-width:560px}
+.brand-txt .dots{margin:14px 0 8px}
+.brand-txt .hex{font:13px 'JetBrains Mono',monospace;color:var(--soft)}
+@media(max-width:600px){.tile.wide{flex-direction:column;text-align:center}.brand-txt .dots{justify-content:center}.phone{width:136px}.p1{left:calc(50% - 138px)}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:100%}
+.steps div{display:flex;flex-direction:column;gap:2px;padding-left:16px;border-left:2px solid var(--rose)}
+.steps b{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:26px;line-height:1.1}
+.steps span{color:var(--soft);font-size:15px}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr) minmax(0,1fr);text-align:left}}
+@media(max-width:760px){.people{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+  .grid{grid-template-columns:minmax(0,1fr)}
+  .box{border-radius:28px;padding:10px}.grid{gap:10px}
+  .art{height:220px}
+  .editor{font-size:11.5px;inset:20px 16px 0 16px}
+  header.wrap{padding-top:44px}
+  .graph,.tools{display:none}
+}
+@media (prefers-reduced-motion:reduce){.tile,.go,.li{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img class="logo" src="logo.png" alt="Logo da Suki Doces">
+  <h1>Suki Doces</h1>
+  <p class="intro">E-commerce de doces artesanais em três frentes: loja web, painel administrativo e aplicativo mobile. Uma marca, três ritmos.</p>
+  <div class="meta"><span>Projeto Integrador</span><span>Sistemas para Internet</span><span>Senac Santo Amaro</span></div>
+</header>
+
+<main class="wrap">
+  <div class="box" role="list" aria-label="Links do projeto">
+    <div class="grid">
+
+      <a class="tile" role="listitem" href="https://expo.dev/accounts/sukidoces/projects/SukiDoces/builds/b8a235f5-6831-44a5-bd49-93e69e031e0c" target="_blank" rel="noopener">
+        <div class="art a-app">
+          <div class="phone p1"><img src="app-produto.jpg" alt="Tela de produto do app"></div>
+          <div class="phone p2"><img src="app-home.jpg" alt="Tela inicial do app"></div>
+          <div class="qr" aria-hidden="true"><img src="qr-app.png" alt=""><span>Escaneie para<br>instalar no Android</span></div>
+        </div>
+        <div class="info"><div><h2>Aplicativo</h2><p>Baixe o app · React Native + Expo</p></div><span class="go" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="tile" role="listitem" href="https://sukidoces.vercel.app/" target="_blank" rel="noopener">
+        <div class="art a-web">
+          <div class="laptop">
+            <div class="screen">
+              <div class="bar"><i></i><i></i><i></i><span>sukidoces.vercel.app</span></div>
+              <img src="site.jpg" alt="Página da loja Suki Doces no navegador">
+            </div>
+            <div class="base"></div>
+          </div>
+        </div>
+        <div class="info"><div><h2>Site</h2><p>A loja online · sukidoces.vercel.app</p></div><span class="go" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="tile" role="listitem" href="https://github.com/Suki-Doces" target="_blank" rel="noopener">
+        <div class="art a-code" aria-hidden="true">
+          <div class="editor"><span class="c">// produto.controller.ts</span>
+<span class="f">@Controller</span>(<span class="s">'produtos'</span>)
+<span class="k">export class</span> ProdutoController {
+  <span class="k">constructor</span>(
+    <span class="k">private</span> listar: ListarProdutos
+  ) {}
+
+  <span class="f">@Get</span>()
+  findAll() {
+    <span class="k">return</span> this.listar.execute();
+  }
+}</div>
+          <svg class="graph" viewBox="0 0 96 120">
+            <path d="M24 8 V112" stroke="#E92290" stroke-width="3" fill="none"/>
+            <path d="M24 30 C24 46 70 40 70 58 V76 C70 92 24 86 24 102" stroke="#F7B5CC" stroke-width="3" fill="none"/>
+            <circle cx="24" cy="14" r="7" fill="#E92290"/><circle cx="24" cy="44" r="7" fill="#E92290"/>
+            <circle cx="70" cy="62" r="7" fill="#F7B5CC"/><circle cx="24" cy="74" r="7" fill="#E92290"/>
+            <circle cx="24" cy="104" r="8" fill="#201613" stroke="#E92290" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="info"><div><h2>Repositório</h2><p>Código no GitHub · Suki-Doces</p></div><span class="go" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="tile" role="listitem" href="https://www.figma.com/design/MhMvft2hYyX39UNHooCcr3/Suki-Doces?m=auto&amp;t=VPOTUtBJAF4UZUrg-1" target="_blank" rel="noopener">
+        <div class="art a-fig">
+          <span class="fr-label">Brand Guidelines</span>
+          <div class="bg-frame"><img src="brand.jpg" alt="Brand Guidelines da Suki Doces no Figma"></div>
+          <div class="sel" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <span class="dim" aria-hidden="true">1440 × 8000</span>
+          <div class="cursor" aria-hidden="true"><svg width="20" height="22" viewBox="0 0 20 22" style="position:absolute"><path d="M2 2 L17 11 L10 12.5 L7 19 Z" fill="#201613" stroke="#fff" stroke-width="1.5"/></svg><b>Cristian</b></div>
+          <div class="swatches" aria-hidden="true"><i style="background:#E92290"></i><i style="background:#F7B5CC"></i><i style="background:#533931"></i><i style="background:#201613"></i></div>
+          <div class="tools" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="info"><div><h2>Figma</h2><p>Design system, telas e protótipos</p></div><span class="go" aria-hidden="true">→</span></div>
+      </a>
+
+      <div class="tile wide">
+        <div class="steps">
+          <div><b>Design</b><span>Figma e design system próprio</span></div>
+          <div><b>Loja web</b><span>Vitrine e compra pelo navegador</span></div>
+          <div><b>App mobile</b><span>React Native com Expo</span></div>
+          <div><b>API</b><span>NestJS, MySQL e deploy na nuvem</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="team" aria-labelledby="eq">
+    <h2 id="eq">Quem fez</h2>
+    <p class="sub">Três pessoas, uma loja inteira.</p>
+    <div class="people">
+      <article class="person">
+        <div class="av" style="background:#E92290">CG</div>
+        <h3>Cristian Gonçalves</h3>
+        <p class="role">Lead Product Designer · Front-end Support</p>
+        <p class="stack">UX/UI, Design System, Figma, React Native, Expo e TypeScript</p>
+        <a class="li" href="https://www.linkedin.com/in/cristian-gon%C3%A7alves-a35019399" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </article>
+      <article class="person">
+        <div class="av" style="background:#C2166F">DF</div>
+        <h3>Daniel Fuentes</h3>
+        <p class="role">Lead Front-end Developer</p>
+        <p class="stack">React Native, Expo e TypeScript</p>
+        <a class="li" href="https://www.linkedin.com/in/davidfontz/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </article>
+      <article class="person">
+        <div class="av" style="background:#533931">TA</div>
+        <h3>Tiago Antunes</h3>
+        <p class="role">Back-end Developer</p>
+        <p class="stack">NestJS, Node.js e API REST</p>
+        <a class="li" href="https://www.linkedin.com/in/tiago-antunes-paz-de-oliveira-174687254/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span class="serif">Um carinho em cada mordida.</span>
+  Suki Doces · Projeto Integrador · 2026
+</footer>
+</body>
+</html>
